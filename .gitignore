@@ -1,0 +1,20 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+*.tsbuildinfo
+.env*
+!.env.example
+
+# Local Netlify folder
+.netlify/
+
+# Local QA, browser automation, and generated exam output
+.playwright-cli/
+artifacts/
+print-test.html
+
+# AI Studio / alternate runtime lockfile (this project uses npm)
+deno.lock

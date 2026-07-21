@@ -1,0 +1,6 @@
+{
+  "name": "LLM Candidate Study & LaTeX Planner",
+  "description": "帮助大模型岗位求职者定制复习计划、记录每日学习内容并生成LaTeX数学公式笔记与进度可视化报告的智能备考系统",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_DEEPSEEK_API"]
+}
