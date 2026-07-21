@@ -12,13 +12,13 @@
   "homepage": "https://github.com/LHY-dlut/llm-mastery-loop#readme",
   "type": "module",
   "scripts": {
-    "dev": "node ./node_modules/tsx/dist/cli.mjs server-local.ts",
-    "build": "node ./node_modules/vite/bin/vite.js build && node ./node_modules/esbuild/bin/esbuild server-local.ts --bundle --platform=node --format=cjs --packages=external --sourcemap --outfile=dist/server.cjs",
-    "build:netlify": "node ./node_modules/vite/bin/vite.js build",
+    "dev": "tsx server-local.ts",
+    "build": "vite build && esbuild server-local.ts --bundle --platform=node --format=cjs --packages=external --sourcemap --outfile=dist/server.cjs",
+    "build:netlify": "vite build",
     "start": "node dist/server.cjs",
-    "clean": "rm -rf dist server.js",
-    "lint": "node ./node_modules/typescript/bin/tsc --noEmit",
-    "eval": "node ./node_modules/tsx/dist/cli.mjs tests/evals/run-evals.ts",
+    "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
+    "lint": "tsc --noEmit",
+    "eval": "tsx tests/evals/run-evals.ts",
     "smoke:live": "node scripts/live-api-smoke.mjs"
   },
   "dependencies": {
